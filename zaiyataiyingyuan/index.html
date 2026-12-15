@@ -1,0 +1,1020 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚太影院_亚太影院在线选座_亚太影城最新排片</title>
+<meta name="description" content="亚太影院官方站点，提供亚太影城最新排片、在线选座、IMAX与杜比影厅介绍、会员权益、团体包场与观影活动资讯。">
+<meta name="keywords" content="亚太影院,亚太影城,在线选座,最新排片,IMAX影厅">
+<meta name="theme-color" content="#12203a">
+<link rel="canonical" href="https://www.yataicinema.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "亚太影院",
+  "alternateName": "亚太影城",
+  "url": "https://www.yataicinema.example/",
+  "description": "亚太影院是集IMAX巨幕、杜比全景声与艺术影厅于一体的现代化连锁影院品牌，提供在线选座、会员权益与团体包场服务。",
+  "openingHours": "Mo-Su 09:00-01:00",
+  "priceRange": "¥39-¥128",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "亚太影视中心 4 层"
+  },
+  "areaServed": "亚太地区",
+  "makesOffer": [
+    {"@type": "Offer", "name": "IMAX 巨幕影厅"},
+    {"@type": "Offer", "name": "杜比全景声厅"},
+    {"@type": "Offer", "name": "艺术电影专场"}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#12203a;
+  --ink-2:#1c3055;
+  --brand:#e2452f;
+  --brand-2:#ff7a4d;
+  --gold:#f2b544;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dde3ef;
+  --muted:#5b6a86;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,32,58,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* ===== 头部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(18,32,58,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.10);
+  color:#fff;
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:#fff;white-space:nowrap}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--gold));box-shadow:0 0 0 4px rgba(226,69,47,.22)}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.93rem;
+  color:#dbe4f5;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.13);color:#fff}
+.toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:1rem;line-height:1.2;
+}
+.hero-actions{margin-left:1rem}
+
+/* ===== 按钮 ===== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:0;border-radius:999px;padding:.7rem 1.4rem;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .2s,background .2s;touch-action:manipulation;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(226,69,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(226,69,47,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-outline{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(10,18,34,.92) 0%,rgba(18,32,58,.78) 55%,rgba(28,48,85,.55) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(226,69,47,.45),transparent 65%);filter:blur(6px);
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(3rem,7vw,6rem) 0 clamp(2.5rem,5vw,4rem)}
+.hero-kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold);border:1px solid rgba(242,181,68,.5);border-radius:999px;padding:.25rem .85rem;margin:0 0 1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{max-width:56ch;color:#cfd9ee;font-size:clamp(.97rem,1.6vw,1.08rem);margin:0 0 1.8rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,5vw,3.2rem);
+  padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.16);
+}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#a9b7d3}
+
+/* ===== 通用 section ===== */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;color:var(--brand);font-weight:700;text-transform:uppercase;margin:0 0 .5rem}
+.section h2{font-size:clamp(1.35rem,2.9vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+.alt-bg{background:linear-gradient(180deg,#ffffff, #eef2f9)}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(18,32,58,.16);border-color:#c9d5ea}
+.card-media{position:relative;aspect-ratio:16/10;background:#101c33;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(226,69,47,.94);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.badge.gold{background:rgba(242,181,68,.95);color:#3b2a00}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:#7b89a6;margin-top:auto;padding-top:.6rem}
+.chip{
+  background:#eef2fb;color:var(--ink-2);border-radius:999px;padding:.15rem .6rem;font-size:.75rem;font-weight:600;
+}
+.chip.active{background:var(--ink);color:#fff}
+
+/* ===== 排片筛选 ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.toolbar input[type="search"]::placeholder{color:#94a1bb}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-chips button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.84rem;color:var(--ink-2);transition:all .18s;
+}
+.filter-chips button:hover{border-color:var(--brand);color:var(--brand)}
+.filter-chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.result-count{font-size:.85rem;color:var(--muted)}
+.empty{
+  display:none;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+.empty.show{display:block}
+
+/* ===== 影厅 ===== */
+.hall{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:0;border-radius:var(--radius);
+  overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.hall:nth-child(even) .hall-media{order:2}
+.hall-media{background:#101c33;min-height:260px}
+.hall-media img{width:100%;height:100%;object-fit:cover}
+.hall-info{padding:clamp(1.4rem,3vw,2.2rem);display:flex;flex-direction:column;gap:.7rem;justify-content:center}
+.hall-info h3{margin:0;font-size:clamp(1.1rem,2.2vw,1.4rem)}
+.hall-info p{margin:0;color:var(--muted);font-size:.94rem}
+.taglist{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.4rem}
+.taglist span{font-size:.76rem;background:#f0f4fb;border-radius:8px;padding:.2rem .6rem;color:var(--ink-2);font-weight:600}
+.hall-stack{display:grid;gap:1.6rem}
+
+/* ===== 活动点赞 / 收藏 ===== */
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+}
+.post h3{margin:0;font-size:1.08rem}
+.post p{margin:0;font-size:.92rem;color:var(--muted)}
+.post-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:auto;padding-top:.7rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.35rem .85rem;font-size:.84rem;color:var(--ink-2);transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act[aria-pressed="true"]{background:rgba(226,69,47,.10);border-color:var(--brand);color:var(--brand);font-weight:700}
+.act.saved[aria-pressed="true"]{background:rgba(242,181,68,.18);border-color:#d9a02f;color:#8a6410}
+
+/* ===== 会员权益 ===== */
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.perk{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.perk:hover{transform:translateY(-4px);border-color:#c9d5ea}
+.perk .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,rgba(226,69,47,.12),rgba(242,181,68,.2));margin-bottom:.8rem;
+}
+.perk h3{margin:0 0 .35rem;font-size:1.02rem}
+.perk p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  box-shadow:0 6px 18px rgba(18,32,58,.06);transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{content:"–";transform:rotate(0)}
+.faq p{margin:0 0 1rem;color:var(--muted);font-size:.92rem}
+
+/* ===== 评价 ===== */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--ink-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.9rem}
+.review .who b{display:block}
+.review .who span{font-size:.78rem;color:#7b89a6}
+.stars{color:var(--gold);font-size:.85rem;letter-spacing:.1em}
+.review p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* ===== 订票流程 ===== */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem 1.2rem;
+  box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.1rem;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-weight:800;font-size:.8rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.step h3{margin:.4rem 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.87rem;color:var(--muted)}
+
+/* ===== CTA 条 ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--ink) 0%,var(--ink-2) 60%,#274070 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 44px rgba(18,32,58,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.7vw,1.9rem)}
+.cta-band p{margin:0;color:#c6d2ea;font-size:.95rem}
+.cta-band .btns{display:flex;flex-direction:column;gap:.7rem}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0e1a2e;color:#a9b7d3;margin-top:clamp(2rem,5vw,3.5rem);padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.88rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-brand p{font-size:.89rem;margin:.7rem 0 0;max-width:40ch}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== 浮动元素 ===== */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;border:0;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(18,32,58,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(18,32,58,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .perks{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .btns{flex-direction:row;flex-wrap:wrap}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .header-inner{flex-wrap:wrap;padding:.6rem 0}
+  .toggle{display:block}
+  .nav{
+    flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;margin:0;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .7rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero-actions{display:none}
+  .g-3,.g-2,.g-4,.reviews,.perks,.steps{grid-template-columns:1fr}
+  .hall{grid-template-columns:1fr}
+  .hall:nth-child(even) .hall-media{order:0}
+  .hall-media{min-height:200px}
+  .footer-grid{grid-template-columns:1fr}
+  .highlight-grid,.review-duo,.schedule-home{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="亚太影院首页">
+      <span class="dot" aria-hidden="true"></span>亚太影院
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#screenings">最新排片</a></li>
+        <li><a href="#halls">特色影厅</a></li>
+        <li><a href="#news">影讯动态</a></li>
+        <li><a href="#perks">会员权益</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary hero-actions" href="#screenings">在线选座</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <p class="hero-kicker">亚太影院 · 官方品牌站</p>
+      <h1 id="heroTitle">在<em>亚太影院</em>，把每一次观影都变成一场仪式</h1>
+      <p class="lead">亚太影院深耕亚太影城布局，涵盖 IMAX 巨幕厅、杜比全景声厅与艺术电影专场。当天排片实时同步，支持在线选座、会员积分抵扣与团体包场预约，让银幕亮起前的那几分钟，也值得期待。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#screenings">查看今日排片</a>
+        <a class="btn btn-ghost" href="#halls">了解特色影厅</a>
+      </div>
+
+      <div class="hero-stats" style="margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.16);display:grid;gap:1rem">
+        <div><b>28</b><span>亚太影城直营门店</span></div>
+        <div><b>156</b><span>在营放映厅数</span></div>
+        <div><b>4K</b><span>激光放映标准</span></div>
+        <div><b>24h</b><span>线上购票与改签</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌主张 -->
+  <section class="section" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">关于亚太影院</p>
+        <h2 id="aboutTitle">以影为媒，做亚太地区观众的长期观影伙伴</h2>
+        <p>亚太影院从设备、座椅到影厅声学反复打磨，坚持按口碑与上座率排片，为每个观众保留一段沉浸的黑暗时光。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="亚太影院IMAX巨幕厅观众席视角" loading="lazy">
+            <span class="badge">放映标准</span>
+          </div>
+          <div class="card-body">
+            <h3>4K 激光放映与校准</h3>
+            <p>亚太影院全部主力厅采用 RGB 激光光源，每季度进行亮度与色温校准，确保画面层次在中后区依旧清晰。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" alt="亚太影院杜比全景声影厅环绕音响与银幕" loading="lazy">
+            <span class="badge gold">声学体验</span>
+          </div>
+          <div class="card-body">
+            <h3>杜比全景声定制声场</h3>
+            <p>顶置与侧环绕声道独立调校，动作片的爆破声、悬疑片的呼吸声都能定位到具体方位，不靠音量堆砌氛围。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="亚太影院艺术影厅宽排座椅与柔光环境" loading="lazy">
+            <span class="badge">观影舒适</span>
+          </div>
+          <div class="card-body">
+            <h3>1.1 米宽排距与可调扶手</h3>
+            <p>影厅排距不低于 1.1 米，扶手支持收起，家庭观影与儿童同座更从容；散场通道按人流方向单向设计。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新排片 -->
+  <section class="section alt-bg" id="screenings" aria-labelledby="screeningsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">今日与本周</p>
+        <h2 id="screeningsTitle">亚太影院最新排片与在线选座</h2>
+        <p>输入片名或影厅类型即可实时筛选，排片与票务系统同步，售罄场次需以影院端为准。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索片名、类型或影厅，例如：巨幕 / 悬疑 / 动画" aria-label="搜索排片">
+        <div class="filter-chips" id="filterChips" role="group" aria-label="按影厅类型筛选">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="IMAX" aria-pressed="false">IMAX巨幕</button>
+          <button type="button" data-filter="杜比" aria-pressed="false">杜比全景声</button>
+          <button type="button" data-filter="艺术" aria-pressed="false">艺术放映</button>
+          <button type="button" data-filter="亲子" aria-pressed="false">亲子专场</button>
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite">共 8 场</span>
+      </div>
+
+      <div class="grid g-4" id="scheduleList">
+        <article class="card" data-hall="IMAX" data-key="深海回声 科幻 IMAX巨幕 19:30">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=60" alt="科幻片深海回声亚太影院IMAX巨幕排片海报" loading="lazy">
+            <span class="badge">IMAX巨幕</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <p>科幻 / 冒险。海洋科考队在万米海沟收到回声信号，全程 IMAX 画幅，建议选中区偏后座位。</p>
+            <div class="meta"><span class="chip">19:30</span><span class="chip">2 号巨幕厅</span><span class="chip">¥88</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-hall="杜比" data-key="雾港迷案 悬疑 杜比全景声 21:10">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=60" alt="悬疑片雾港迷案亚太影院杜比全景声厅排片" loading="lazy">
+            <span class="badge gold">杜比全景声</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港迷案</h3>
+            <p>悬疑 / 剧情。雨夜港口的目击者证词互相矛盾，全景声厅对雨声的布置会改变你对场景的判断。</p>
+            <div class="meta"><span class="chip">21:10</span><span class="chip">5 号全景声厅</span><span class="chip">¥72</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-hall="艺术" data-key="长街旧照 艺术片 4K修复 14:00">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=60" alt="艺术片长街旧照4K修复版亚太影院艺术影厅放映" loading="lazy">
+            <span class="badge">4K修复</span>
+          </div>
+          <div class="card-body">
+            <h3>长街旧照</h3>
+            <p>艺术放映 / 修复经典。胶片颗粒与街景细节重新扫描，映后有十五分钟影评人交流环节。</p>
+            <div class="meta"><span class="chip">14:00</span><span class="chip">艺术影厅</span><span class="chip">¥58</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-hall="亲子" data-key="星尘小队 动画 亲子专场 10:30">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=60" alt="动画片星尘小队亚太影院亲子专场排片" loading="lazy">
+            <span class="badge">亲子专场</span>
+          </div>
+          <div class="card-body">
+            <h3>星尘小队</h3>
+            <p>动画 / 家庭。灯光略亮、音量柔化，开场前十分钟可自由退场，适合带六岁以下小朋友。</p>
+            <div class="meta"><span class="chip">10:30</span><span class="chip">亲子厅</span><span class="chip">¥45</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-hall="IMAX" data-key="北纬三十度 纪录 IMAX巨幕 16:20">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=700&q=60" alt="自然纪录片北纬三十度亚太影院巨幕厅放映" loading="lazy">
+            <span class="badge">IMAX巨幕</span>
+          </div>
+          <div class="card-body">
+            <h3>北纬三十度</h3>
+            <p>纪录 / 自然。航拍与水下长镜头占全片七成，巨幕厅的亮度优势能让高原雪线保持通透。</p>
+            <div class="meta"><span class="chip">16:20</span><span class="chip">2 号巨幕厅</span><span class="chip">¥68</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-hall="杜比" data-key="鼓点之上 音乐 杜比全景声 20:00">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?auto=format&fit=crop&w=700&q=60" alt="音乐片鼓点之上亚太影院杜比全景声厅现场录影放映" loading="lazy">
+            <span class="badge gold">杜比全景声</span>
+          </div>
+          <div class="card-body">
+            <h3>鼓点之上</h3>
+            <p>音乐 / 传记。鼓组拾音保留大量中低频细节，建议提前半小时入场，感受低频包场。</p>
+            <div class="meta"><span class="chip">20:00</span><span class="chip">5 号全景声厅</span><span class="chip">¥76</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-hall="艺术" data-key="第七个春天 剧情 艺术放映 13:30">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=60" alt="剧情片第七个春天亚太影院艺术影厅放映" loading="lazy">
+            <span class="badge">艺术放映</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个春天</h3>
+            <p>剧情 / 文艺。长镜头与自然光拍摄，艺术影厅低照度环境更接近原始放映意图。</p>
+            <div class="meta"><span class="chip">13:30</span><span class="chip">艺术影厅</span><span class="chip">¥52</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-hall="亲子" data-key="纸飞机旅行记 动画 亲子专场 11:00">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=60" alt="动画片纸飞机旅行记亚太影院亲子厅专场" loading="lazy">
+            <span class="badge">亲子专场</span>
+          </div>
+          <div class="card-body">
+            <h3>纸飞机旅行记</h3>
+            <p>动画 / 成长。片长 84 分钟，单一主线叙事，映前有手作纸飞机的小互动，需提前十分钟入座。</p>
+            <div class="meta"><span class="chip">11:00</span><span class="chip">亲子厅</span><span class="chip">¥42</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">
+        没有匹配的场次，换个关键词试试，或回到「全部」查看亚太影院当日完整排片。
+      </div>
+    </div>
+  </section>
+
+  <!-- 特色影厅 -->
+  <section class="section" id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">影厅矩阵</p>
+        <h2 id="hallsTitle">四类影厅，四种观影节奏</h2>
+        <p>亚太影院不追求厅数堆叠，而是让每一类影厅对应一种观影需求：视听冲击、声音细节、创作还原与家庭友好。</p>
+      </div>
+
+      <div class="hall-stack">
+        <article class="hall">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1000&q=60" alt="亚太影院IMAX巨幕厅激光放映银幕与阶梯观众席" loading="lazy">
+          </div>
+          <div class="hall-info">
+            <h3>IMAX 巨幕厅</h3>
+            <p>银幕宽度超过 20 米，配合 1.9 的画幅切换，适合视野开阔的动作场面与自然纪录片。座椅在中区偏后两排形成最佳视角带。</p>
+            <div class="taglist"><span>RGB 激光</span><span>12.1 声道</span><span>银幕 21 米</span><span>最佳区提示</span></div>
+          </div>
+        </article>
+
+        <article class="hall">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=60" alt="亚太影院杜比全景声厅顶置与环绕音箱布局" loading="lazy">
+          </div>
+          <div class="hall-info">
+            <h3>杜比全景声厅</h3>
+            <p>顶置音箱与侧环绕分层处理，声音从平面走向三维。雨、风、人群的低语会被分配到不同高度，悬疑与音乐类型收益最大。</p>
+            <div class="taglist"><span>顶置声道</span><span>低频独立</span><span>声压平衡</span><span>悬疑片优选</span></div>
+          </div>
+        </article>
+
+        <article class="hall">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1000&q=60" alt="亚太影院艺术影厅低照度环境与可调座椅" loading="lazy">
+          </div>
+          <div class="hall-info">
+            <h3>艺术放映厅</h3>
+            <p>环境照度更低、色彩偏移更小，4K 修复片源按原始帧率播放。每周固定两个场次安排映后对谈，观众可直接提问。</p>
+            <div class="taglist"><span>原帧率</span><span>低照度</span><span>映后对谈</span><span>修复片源</span></div>
+          </div>
+        </article>
+
+        <article class="hall">
+          <div class="hall-media">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=1000&q=60" alt="亚太影院亲子厅柔光通道与低排座席" loading="lazy">
+          </div>
+          <div class="hall-info">
+            <h3>亲子友好厅</h3>
+            <p>灯光半亮、音量柔化，过道设有夜灯与临时通道，开场十分钟内可从容退场。厅内提供儿童增高垫与降噪耳罩借还服务。</p>
+            <div class="taglist"><span>柔化音量</span><span>夜灯通道</span><span>增高垫</span><span>降噪耳罩</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影讯动态 + 互动 -->
+  <section class="section alt-bg" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">亚太影院资讯</p>
+        <h2 id="newsTitle">影讯动态与观众共创</h2>
+        <p>排片调整、影厅升级与影迷活动都记录在这里。你可以为喜欢的动态点赞、收藏，随时回看。</p>
+      </div>
+
+      <div class="grid g-3" id="postList">
+        <article class="post">
+          <h3>冬季排片调整：午夜场次增加</h3>
+          <p>12 月起，亚太影院在周五、周六增加 23:30 与 00:20 两个午夜场，主要覆盖悬疑与音乐类影片。会员线上改签费同步下调，临时起意也能从容入场。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false" data-base="128">👍 点赞 <span class="num">128</span></button>
+            <button class="act saved" type="button" aria-pressed="false" data-base="0">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3>2 号巨幕厅完成激光光源升级</h3>
+          <p>完成升级后，2 号巨幕厅峰值亮度提升约三成，深色场景的暗部层次保留更多。针对《深海回声》一类低照度影片，影院同时调整了中区偏后座位的视角推荐。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false" data-base="96">👍 点赞 <span class="num">96</span></button>
+            <button class="act saved" type="button" aria-pressed="false" data-base="0">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3>艺术放映厅映后对谈日历公布</h3>
+          <p>本月安排四场映后对谈，主题围绕修复片源的画幅取舍与声音还原。每场 15 分钟，持票观众可现场参与，不设额外费用。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false" data-base="74">👍 点赞 <span class="num">74</span></button>
+            <button class="act saved" type="button" aria-pressed="false" data-base="0">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3>亲子专场新增降噪耳罩借还服务</h3>
+          <p>亲子厅入口处新增降噪耳罩借还台，凭票可免费借用，散场前归还。影院同时把开场前的提示音量下调两档，让第一次进影院的小朋友更容易适应。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false" data-base="58">👍 点赞 <span class="num">58</span></button>
+            <button class="act saved" type="button" aria-pressed="false" data-base="0">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3>会员积分新规：观影与卖品统一累计</h3>
+          <p>观影消费与卖品消费统一按 1 元 1 分累计，积分可在选座页面直接抵扣票款，最高抵扣单张票价的五成，不设最低消费门槛。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false" data-base="83">👍 点赞 <span class="num">83</span></button>
+            <button class="act saved" type="button" aria-pressed="false" data-base="0">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3>团体包场与生日影厅预约开放</h3>
+          <p>20 人以上可申请团体包场，含独立放映通道与专属场次时间；生日影厅提供片头字幕定制，需提前七日提交内容审核。</p>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false" data-base="61">👍 点赞 <span class="num">61</span></button>
+            <button class="act saved" type="button" aria-pressed="false" data-base="0">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员权益 -->
+  <section class="section" id="perks" aria-labelledby="perksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">会员体系</p>
+        <h2 id="perksTitle">亚太影院会员，把优待放在细节里</h2>
+        <p>会员权益不靠复杂规则，而是围绕选座、改签、卖品与专场四件事，做长期稳定的让利。</p>
+      </div>
+      <div class="perks">
+        <article class="perk">
+          <div class="ico" aria-hidden="true">🎟</div>
+          <h3>票款积分直抵</h3>
+          <p>1 元 1 分，选座时直接抵扣，单张最高抵五成票价，积分有效期两年，跨门店通用。</p>
+        </article>
+        <article class="perk">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>免费改签一次</h3>
+          <p>开场前 2 小时可线上改签同一影片的其他场次，会员每月享有一次免手续费机会。</p>
+        </article>
+        <article class="perk">
+          <div class="ico" aria-hidden="true">🍿</div>
+          <h3>卖品组合折扣</h3>
+          <p>爆米花与饮品组合享会员价，散场后的咖啡券可在同一门店次日使用，不设时段限制。</p>
+        </article>
+        <article class="perk">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>专场优先选座</h3>
+          <p>艺术放映与亲子专场开放选座前 24 小时，会员可提前锁定座位，情侣座与家庭连座优先。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section class="section alt-bg" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">观影指南</p>
+        <h2 id="guideTitle">四步完成一次顺畅的观影</h2>
+        <p>从查到取，流程尽量短。第一次来亚太影院的观众，按下面四步走即可。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>查询排片</h3>
+          <p>在排片区按影厅类型或片名筛选，留意场次时间、影厅编号与票档说明。</p>
+        </article>
+        <article class="step">
+          <h3>在线选座</h3>
+          <p>选择座位与人数，会员可同步抵扣积分。提交后生成取票码，短信与站内消息各一份。</p>
+        </article>
+        <article class="step">
+          <h3>到店取票</h3>
+          <p>入口自助机扫码取票，也可凭取票码在人工窗口核验。开场前十五分钟入场最从容。</p>
+        </article>
+        <article class="step">
+          <h3>入场观影</h3>
+          <p>按票面对应影厅入座，巨幕与全景声厅需核对厅号；散场走单向通道，避免逆行拥堵。</p>
+        </article>
+      </div>
+
+      <div class="grid g-2" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=60" alt="亚太影院大厅自助取票机与检票通道" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>交通与停车提示</h3>
+            <p>门店位于商业体中高层，驾车可停至地下二层影院专用泊位，凭当日票根两小时内免费。地铁出站后沿连廊步行约五分钟直达影院入口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=60" alt="亚太影院观众在影厅入口核对取票码入场" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>未成年人与其他须知</h3>
+            <p>分级提示以页面标注为准，未成年人建议由成人陪同入场。影院内禁止携带外带热食与含气饮品，儿童座垫与降噪耳罩可向服务台免费借用。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众评价 -->
+  <section class="section" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">观众声音</p>
+        <h2 id="reviewTitle">来自亚太影院常客的真实反馈</h2>
+        <p>以下评价整理自门店服务回访与线上留言，聚焦影厅体验与流程效率。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><b>林女士</b><span>会员 · 观影 3 年</span></div></div>
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>巨幕厅中区偏后的位置确实看得出视角差异，暗部细节不糊。线上改签处理很快，临时换场也没多花钱。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><div><b>周先生</b><span>悬疑片爱好者</span></div></div>
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>全景声厅的雨声是从头顶落下来的，不是从两边贴过来，看完以后对场景判断都变了。音量大但不刺耳。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><div><b>陈同学</b><span>艺术放映常客</span></div></div>
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>修复片源在艺术厅看很舒服，映后对谈时间虽短但信息密度高。周末场次偏满，建议提前两天选座。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt-bg" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2 id="faqTitle">关于购票与观影的常见疑问</h2>
+        <p>点击问题即可展开，若仍有疑问可至门店服务台或通过在线客服咨询。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>在线选座后还能改签吗？</summary>
+          <p>开场前 2 小时内可在订单页选择改签同一影片的其他场次。会员每月一次免手续费，非会员按规则收取少量手续费。改签后原座位即时释放。</p>
+        </details>
+        <details>
+          <summary>巨幕厅和全景声厅的票价为什么不同？</summary>
+          <p>两类影厅的放映设备、银幕尺寸与声学投入不同，座椅密度更低，因此票价按影厅等级分档。会员积分可按比例抵扣，实际支出差距会更小。</p>
+        </details>
+        <details>
+          <summary>亲子专场与普通场次有什么区别？</summary>
+          <p>亲子专场在开场十分钟内允许自由退场，场内灯光保留半亮，音量经过柔化处理，并备有儿童增高垫与降噪耳罩借还服务。</p>
+        </details>
+        <details>
+          <summary>团体包场需要提前多久预约？</summary>
+          <p>常规包场建议提前七日提交需求，含片头字幕定制的生日影厅需在审核通过后确认。包场人数少于 20 人时，影院会推荐合并至开放场次。</p>
+        </details>
+        <details>
+          <summary>积分有效期是多久，能否跨门店使用？</summary>
+          <p>积分自到账起两年内有效。亚太影院直营门店通用，线上选座与门店卖品均支持抵扣，单张票最高抵扣票价的五成。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">下一场好电影，已经在亚太影院等你</h2>
+          <p>查看当日排片、锁定心仪座位，或预约一场专属的团体包场。银幕亮起之前，所有准备都已经替你想好了。</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="#screenings">立即在线选座</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="亚太影院页脚首页链接">
+          <span class="dot" aria-hidden="true"></span>亚太影院
+        </a>
+        <p>亚太影院以 4K 激光放映与杜比全景声为核心，服务亚太地区观众，提供在线选座、会员权益与团体包场服务。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#screenings">最新排片</a></li>
+          <li><a href="#halls">特色影厅</a></li>
+          <li><a href="#news">影讯动态</a></li>
+          <li><a href="#perks">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#screenings">在线选座</a></li>
+          <li><a href="#perks">团体包场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>服务热线：400-000-0000</li>
+          <li>营业时间：09:00 – 次日 01:00</li>
+          <li>地址：亚太影视中心 4 层</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 亚太影院 · 保留所有权利</span>
+      <span>页面内容以门店实际排片与现场公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 排片搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips button'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#scheduleList .card'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var hall = (el.getAttribute('data-hall') || '').toLowerCase();
+      var key = (el.getAttribute('data-key') || '').toLowerCase();
+      var text = (el.textContent || '').toLowerCase() + ' ' + key;
+      var matchFilter = (activeFilter === 'all') || hall.indexOf(activeFilter.toLowerCase()) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchFilter && matchKw;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 场';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var next = !pressed;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      numEl.textContent = next ? base + 1 : base;
+      showToast(next ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.act.saved').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var next = !pressed;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.textContent = next ? '★ 已收藏' : '☆ 收藏';
+      showToast(next ? '已加入收藏，可随时回看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+          </html>
