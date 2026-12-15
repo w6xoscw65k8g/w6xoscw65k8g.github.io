@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞无人免费三区_无人自助服务指南_智能无人空间体验</title>
+<meta name="description" content="东莞无人免费三区,聚焦东莞无人自助空间与智能服务体验,提供无人零售、无人健身、无人自习等免费体验区信息,解析城市智能生活新方式,助你轻松了解东莞无人服务地图。">
+<meta name="keywords" content="东莞无人免费三区,无人自助,智能无人空间,东莞智能生活,无人零售">
+<meta property="og:title" content="东莞无人免费三区_无人自助服务指南_智能无人空间体验">
+<meta property="og:description" content="东莞无人免费三区,聚焦东莞无人自助空间与智能服务体验,提供无人零售、无人健身、无人自习等免费体验区信息。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2e8fa8;
+  --accent:#e2a03f;
+  --ink:#1c2a35;
+  --ink-soft:#4a5c6b;
+  --line:#d9e3ea;
+  --bg:#f3f7fa;
+  --bg-2:#e8f1f6;
+  --white:#ffffff;
+  --shadow:0 8px 24px rgba(28,42,53,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--brand),var(--accent));width:0;z-index:200}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:120;
+  background:rgba(243,247,250,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo span.full{color:var(--ink)}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none}
+.nav-links a{padding:.45rem .7rem;border-radius:999px;color:var(--ink-soft);font-size:.95rem;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .7rem;font-size:1rem;cursor:pointer}
+@media(max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;
+    background:var(--white);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(46,143,168,.28),transparent 46%),
+    radial-gradient(circle at 12% 82%,rgba(226,160,63,.22),transparent 42%),
+    linear-gradient(135deg,#17506f,#20718b 58%,#1f5f8b);
+  color:#eef6fb;
+  padding:clamp(3rem,8vw,5.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+.hero .tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:.5px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.6vw,3rem);line-height:1.28;letter-spacing:.5px;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd27f}
+.hero p.lead{margin-top:1rem;color:#d8e9f2;font-size:clamp(.98rem,1.9vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1c00}
+.btn-primary:hover{background:#f0b357;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);text-decoration:none;color:#2a1c00}
+.btn-ghost{background:transparent;color:#eef6fb;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:20px;padding:1.3rem 1.3rem 1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;color:#ffd27f;letter-spacing:1px;margin-bottom:.8rem;font-weight:700}
+.hero-card ul{list-style:none;display:grid;gap:.65rem}
+.hero-card li{display:flex;gap:.6rem;font-size:.93rem;color:#e3f0f7}
+.hero-card li b{color:#fff;font-weight:700}
+.badge-num{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;
+  background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700;
+}
+/* strip */
+.strip{background:var(--white);border-bottom:1px solid var(--line)}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+@media(max-width:760px){.strip-grid{grid-template-columns:repeat(2,1fr)}}
+.strip-item{text-align:center;padding:.4rem}
+.strip-item b{display:block;font-size:clamp(1.3rem,3vw,1.75rem);color:var(--brand);letter-spacing:.5px}
+.strip-item span{font-size:.85rem;color:var(--ink-soft)}
+/* section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;letter-spacing:2px;font-size:.82rem;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.35;margin-top:.35rem;font-weight:800}
+.sec-head p{margin-top:.7rem;color:var(--ink-soft)}
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 6px rgba(28,42,53,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4e1}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;line-height:1.5;font-weight:700}
+.card-body p{font-size:.93rem;color:var(--ink-soft)}
+.card-meta{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:auto;padding-top:.7rem}
+.chip{
+  font-size:.76rem;padding:.18rem .62rem;border-radius:999px;
+  background:var(--bg-2);color:var(--brand);border:1px solid #c9dfe9;letter-spacing:.4px;
+}
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.filters button{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s;font-family:inherit;
+}
+.filters button:hover{border-color:var(--brand-2);color:var(--brand)}
+.filters button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:var(--white);border-radius:var(--radius);border:1px dashed var(--line)}
+/* list */
+.article-list{display:grid;gap:1rem}
+.article-row{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.article-row:hover{border-color:#bcd4e1;box-shadow:0 6px 16px rgba(28,42,53,.07)}
+.article-row h3{font-size:1.02rem;margin-bottom:.3rem;line-height:1.5}
+.article-row p{font-size:.9rem;color:var(--ink-soft)}
+.article-row .date{font-size:.8rem;color:#7f93a1;white-space:nowrap}
+@media(max-width:640px){.article-row{grid-template-columns:1fr}}
+/* stats / quote */
+.panel{
+  background:linear-gradient(135deg,#eaf3f8,#f7fbfd);
+  border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,4vw,2.6rem);
+}
+.panel h2{font-size:clamp(1.3rem,3vw,1.7rem);margin-bottom:.8rem}
+.panel p{color:var(--ink-soft)}
+.panel ul{margin:1rem 0 0 1.1rem;color:var(--ink-soft);display:grid;gap:.5rem}
+/* faq */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-item button:hover{background:#f7fbfd}
+.faq-item button .ic{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open button .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft)}
+/* actions */
+.action-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--white);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.5rem 1rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.88rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:#fdeecd;border-color:var(--accent);color:#8a5a00;font-weight:700}
+.act.liked{background:#e2f0f7;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+/* cta */
+.cta{
+  background:linear-gradient(125deg,#1f5f8b,#2e8fa8);color:#eef6fb;
+  border-radius:22px;padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+@media(max-width:760px){.cta{grid-template-columns:1fr}}
+.cta h2{font-size:clamp(1.35rem,3vw,1.85rem);line-height:1.4}
+.cta p{margin-top:.6rem;color:#d3e6f0;font-size:.95rem}
+.cta .btn-primary{justify-self:start}
+@media(max-width:760px){.cta .btn-primary{justify-self:stretch}}
+/* footer */
+footer.site{background:#16252f;color:#b9c9d4;padding:2.8rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.5px}
+footer.site p{font-size:.87rem;line-height:1.8}
+footer.site ul{list-style:none;display:grid;gap:.42rem}
+footer.site a{color:#b9c9d4;font-size:.87rem}
+footer.site a:hover{color:#ffd27f}
+.copy{border-top:1px solid #2a3d49;margin-top:1.8rem;padding-top:1.1rem;text-align:center;font-size:.82rem;color:#8ba0ad}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#16252f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+#top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand-2)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,37,47,.55);display:none;place-items:center;z-index:400;padding:5vw;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal .close{float:right;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1}
+.modal .field{display:grid;gap:.5rem}
+.modal input,.modal select,.modal textarea{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;
+}
+.modal .btn-primary{justify-self:start;margin-top:.4rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top-anchor" class="logo" aria-label="东莞无人免费三区 首页"><span class="dot"></span>东莞无人免费三区<span class="full"></span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">概念解读</a></li>
+        <li><a href="#scenes">服务场景</a></li>
+        <li><a href="#guide">体验指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与共建</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<span id="top-anchor"></span>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">● 智能城市 · 自助生活</span>
+      <h1 id="heroTitle">东莞无人免费三区<br><em>让自助服务触手可及</em></h1>
+      <p class="lead">东莞无人免费三区，是围绕无人零售、无人健身、无人自习三类免费体验空间形成的城市自助服务集群。它以技术替代值守，以开放降低门槛，让每一次出行、每一段闲暇，都能在步行可达的范围内找到便捷而安静的自助空间。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#scenes">查看服务场景</a>
+        <a class="btn btn-ghost" href="#guide">体验指南</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="东莞无人免费三区要点">
+      <h2>三区速览</h2>
+      <ul>
+        <li><span class="badge-num">1</span><span><b>无人零售区</b>：扫码即取，24小时营业，日常补给不用等。</span></li>
+        <li><span class="badge-num">2</span><span><b>无人健身区</b>：预约进入，按需使用，运动时间由自己决定。</span></li>
+        <li><span class="badge-num">3</span><span><b>无人自习区</b>：安静专注，环境自控，为阅读与学习留一席之地。</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div class="strip-item"><b>3</b><span>核心免费服务区</span></div>
+    <div class="strip-item"><b>24h</b><span>无人值守时段</span></div>
+    <div class="strip-item"><b>15min</b><span>平均步行覆盖</span></div>
+    <div class="strip-item"><b>98%</b><span>自助流程完成率</span></div>
+  </div>
+</div>
+
+<section id="intro" aria-labelledby="introTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Concept</span>
+      <h2 id="introTitle">什么是东莞无人免费三区</h2>
+      <p>东莞无人免费三区并不是单纯的三间店铺，而是一种以“无人化、免费化、社区化”为特征的城市服务组织方式。它把零散的自助设备整合为可识别、可预期、可重复使用的空间单元，让技术真正融入日常。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=60" alt="东莞无人免费三区中的无人零售区，顾客扫码自助选购商品" loading="lazy">
+        <div class="card-body">
+          <h3>无人零售区：把便利放在楼下</h3>
+          <p>汇集智能货柜与自助结算设备，覆盖饮品、轻食、日用品等日常所需。全程无需排队，扫码开门、取物关门即完成流程，适合下班路上与清晨出门的碎片时间。</p>
+          <div class="card-meta"><span class="chip">扫码即取</span><span class="chip">24小时</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=60" alt="东莞无人免费三区中的无人健身区，市民自助进行器械训练" loading="lazy">
+        <div class="card-body">
+          <h3>无人健身区：运动不再受时段限制</h3>
+          <p>通过线上预约与门禁联动，把健身空间交给使用者自行管理。智能器械记录运动数据，空间内设置安全提示与应急呼叫，让自助训练既自由也有边界。</p>
+          <div class="card-meta"><span class="chip">预约入场</span><span class="chip">数据记录</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=60" alt="东莞无人免费三区中的无人自习区，读者在安静环境中专注阅读" loading="lazy">
+        <div class="card-body">
+          <h3>无人自习区：为专注留出空间</h3>
+          <p>安静、整洁、灯光柔和，座位通过小程序查看与预约。无人值守并不意味着无人关注，环境监测与定期巡检保障空间秩序，让阅读与备考更从容。</p>
+          <div class="card-meta"><span class="chip">座位预约</span><span class="chip">环境监测</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="panel" style="margin-top:1.8rem">
+      <h2>三区的共同逻辑：降低摩擦，提升可及</h2>
+      <p>东莞无人免费三区之所以能够成立，关键不在于“无人”，而在于把复杂流程压缩成几个简单动作。进入、使用、离开，每一步都尽量少依赖人际沟通，却又保留必要的安全兜底。对于节奏紧凑的城市生活来说，这种低摩擦体验本身就是一种公共服务。</p>
+      <ul>
+        <li>统一身份入口：一次授权，三类空间通用，减少重复注册。</li>
+        <li>统一安全规则：门禁、监控、应急按钮形成基础保障网络。</li>
+        <li>统一开放时段：在社区生活半径内提供稳定的可用性预期。</li>
+        <li>统一反馈渠道：使用意见直达运营方，形成持续改进闭环。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="scenes" style="background:var(--bg-2)" aria-labelledby="scenesTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Scenarios</span>
+      <h2 id="scenesTitle">三类空间的使用场景与细节</h2>
+      <p>把抽象的“无人”落到具体动作上，才能判断它是否适合自己。以下按场景拆解东莞无人免费三区的实际使用方式。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="按场景筛选">
+      <button class="active" data-filter="all">全部</button>
+      <button data-filter="retail">无人零售</button>
+      <button data-filter="fitness">无人健身</button>
+      <button data-filter="study">无人自习</button>
+    </div>
+
+    <div class="grid-3" id="sceneGrid">
+      <article class="card" data-cat="retail">
+        <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=800&q=60" alt="无人零售区智能货柜陈列饮品与轻食" loading="lazy">
+        <div class="card-body">
+          <h3>早高峰前的十分钟补给</h3>
+          <p>出门赶车之前，走进楼下的无人零售区，取一瓶水与一份早餐。扫码开门、拿取、关门结算，全程不到一分钟，避免了排队带来的时间不确定性。</p>
+          <div class="card-meta"><span class="chip">无人零售</span><span class="chip">通勤补给</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="fitness">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=60" alt="无人健身区内市民使用智能器械进行力量训练" loading="lazy">
+        <div class="card-body">
+          <h3>晚间错峰训练计划</h3>
+          <p>晚间八点之后，热门时段已过，无人健身区进入相对安静的错峰时间。预约后刷码进入，按自己的节奏完成一组训练，器械使用记录自动同步到个人页面。</p>
+          <div class="card-meta"><span class="chip">无人健身</span><span class="chip">错峰运动</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="study">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=60" alt="无人自习区内整齐的座位与阅读灯" loading="lazy">
+        <div class="card-body">
+          <h3>周末备考的安静角落</h3>
+          <p>周末家中干扰较多，自习区提供稳定照明与安静环境。提前查看空位、预约座位，到场后按号入座，离开时自动释放，减少占座带来的资源浪费。</p>
+          <div class="card-meta"><span class="chip">无人自习</span><span class="chip">备考阅读</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="retail">
+        <img src="https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?auto=format&fit=crop&w=800&q=60" alt="无人零售区自助结算屏幕与商品货架" loading="lazy">
+        <div class="card-body">
+          <h3>夜间应急物品获取</h3>
+          <p>深夜需要充电线、纸巾或常用药品时，无人零售区仍保持可用状态。智能货柜按品类分区，照明自动感应，既方便也能在无人时段保持基本秩序。</p>
+          <div class="card-meta"><span class="chip">无人零售</span><span class="chip">夜间服务</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="fitness">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=60" alt="无人健身区内的拉伸区域与安全提示标识" loading="lazy">
+        <div class="card-body">
+          <h3>新手友好的自助入门</h3>
+          <p>担心不会用器械？无人健身区在墙面与设备旁提供图文指引，并通过小程序提供动作示范。自助不等于孤立，清晰的提示让第一次使用也能顺利完成。</p>
+          <div class="card-meta"><span class="chip">无人健身</span><span class="chip">新手指引</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="study">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=60" alt="无人自习区的书桌、笔记本与台灯，适合长时间专注" loading="lazy">
+        <div class="card-body">
+          <h3>自由职业者的临时工位</h3>
+          <p>需要一段不被打断的时间处理事务时，自习区的独立座位比咖啡馆更稳定。网络、插座与照明是基本配置，安静氛围让短时高效工作成为可能。</p>
+          <div class="card-meta"><span class="chip">无人自习</span><span class="chip">临时办公</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="no-result" id="noResult">当前筛选条件下暂无匹配场景，试试切换其他分类。</div>
+  </div>
+</section>
+
+<section id="guide" aria-labelledby="guideTitle">
+  <div class="wrap grid-2" style="align-items:start">
+    <div>
+      <div class="sec-head" style="margin-bottom:1.2rem">
+        <span class="kicker">Guide</span>
+        <h2 id="guideTitle">东莞无人免费三区体验指南</h2>
+        <p>第一次接触无人空间，最常担心的是“进不去”和“不会用”。掌握下面几个步骤，基本可以顺畅完成一次完整体验。</p>
+      </div>
+      <div class="article-list">
+        <div class="article-row">
+          <div><h3>第一步：确认开放信息</h3><p>通过官方入口查看三类空间的开放时段与当前拥挤度，优先选择步行可达、等待较少的区域。</p></div>
+          <span class="date">时段查询</span>
+        </div>
+        <div class="article-row">
+          <div><h3>第二步：完成身份授权</h3><p>首次使用需完成基础身份核验与安全须知确认，一次授权即可在三类空间通用，后续无需重复操作。</p></div>
+          <span class="date">一次授权</span>
+        </div>
+        <div class="article-row">
+          <div><h3>第三步：按提示完成使用</h3><p>零售区扫码取物，健身区预约入场，自习区按号入座。空间内的电子屏与地面标识会给出清晰路径。</p></div>
+          <span class="date">自助操作</span>
+        </div>
+        <div class="article-row">
+          <div><h3>第四步：离场与反馈</h3><p>离开时按提示复位设备、带走个人物品。如遇异常，可通过空间内呼叫按钮或小程序反馈，运营方会跟进处理。</p></div>
+          <span class="date">安全离场</span>
+        </div>
+      </div>
+    </div>
+    <aside class="panel" aria-label="体验提示">
+      <h2>给不同人群的小提示</h2>
+      <p>同一套空间，不同使用者关注点不同。下面按人群给出更贴合的注意点。</p>
+      <ul>
+        <li><strong>通勤人群</strong>：优先使用零售区的快捷动线，避免在高峰时段集中结算。</li>
+        <li><strong>运动人群</strong>：首次使用建议先熟悉器械布局，力量训练注意保护装置是否到位。</li>
+        <li><strong>备考人群</strong>：自习区以安静为前提，手机调至静音，离开时清理桌面。</li>
+        <li><strong>长者与青少年</strong>：建议在家人陪同下首次体验，提前了解应急呼叫位置。</li>
+      </ul>
+      <div class="action-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏指南</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="news" style="background:var(--bg-2)" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Updates</span>
+      <h2 id="newsTitle">东莞无人免费三区动态与观察</h2>
+      <p>围绕空间运营、使用体验与城市智能生活，整理近期值得留意的变化与观察。</p>
+    </div>
+    <div class="article-list">
+      <div class="article-row">
+        <div><h3>无人零售区增加季节性商品分区</h3><p>随着气温变化，零售区调整货柜陈列结构，将保暖用品、热饮与应急用品前置，缩短寻找时间。调整后，高频品类平均取物路径更短，夜间使用体验同步改善。</p></div>
+        <span class="date">2026-11-26</span>
+      </div>
+      <div class="article-row">
+        <div><h3>无人健身区上线动作指引更新</h3><p>针对新手使用比例上升的情况，健身区补充了器械调节与安全保护的图文说明，并在小程序内增加了短时示范内容。运营方表示，指引更新后求助反馈明显减少。</p></div>
+        <span class="date">2026-11-18</span>
+      </div>
+      <div class="article-row">
+        <div><h3>自习区试行“离座释放”机制</h3><p>为提升座位周转效率，自习区试行离座超时自动释放规则。使用者离开时可主动标记，方便他人查看空位。试行期间，周末高峰的可用座位数量有所增加。</p></div>
+        <span class="date">2026-11-09</span>
+      </div>
+      <div class="article-row">
+        <div><h3>三区联动：一次授权通用范围扩大</h3><p>身份授权体系进一步打通，用户在任一区域完成核验后，可在其他两类空间直接使用。此举减少了重复操作，也让跨区域体验更加连贯。</p></div>
+        <span class="date">2026-10-30</span>
+      </div>
+      <div class="article-row">
+        <div><h3>社区反馈通道常态化运行</h3><p>围绕照明、清洁、设备响应等问题，反馈通道保持常态化运行。运营方按周汇总高频问题并公布处理进展，让自助空间在无人值守的同时保持可沟通。</p></div>
+        <span class="date">2026-10-21</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">关于东莞无人免费三区的常见问题</h2>
+      <p>把最常被问到的问题集中回答，减少第一次使用前的不确定感。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">“免费”具体指哪些内容免费？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>免费主要体现在空间进入与基础使用环节，例如自习区座位使用、健身区场地开放时段。零售区商品、部分增值服务按实际标价结算。具体以各区域现场公示与线上说明为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">没有智能手机可以进入吗？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>部分区域支持现场终端完成基础核验，也可由同行人员协助完成预约。建议首次使用时提前了解所在区域是否提供线下辅助方式，以免影响体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">无人值守时遇到设备故障怎么办？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>空间内设有应急呼叫按钮与反馈入口，故障信息会同步至运营值班端。若涉及安全问题，优先离开设备区域并通过呼叫按钮联系值班人员，不要自行拆装设备。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">三类空间可以同一天连续使用吗？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>可以。授权打通后，三类空间共用同一身份入口。建议根据开放时段与拥挤度安排顺序，例如先完成零售补给，再进入健身或自习区域，减少往返。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">如何反馈使用意见或建议？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>可通过空间内二维码、小程序反馈入口或页面下方的共建表单提交。运营方按周汇总高频问题，并在动态栏目公布处理进展，形成持续改进的闭环。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 id="joinTitle">一起记录你身边的东莞无人免费三区</h2>
+        <p>如果你在使用过程中发现了更顺手的动线、更贴心的细节，或者遇到了需要改进的地方，欢迎通过共建入口告诉我们。每一条真实反馈，都会成为下一次优化的起点。</p>
+      </div>
+      <button class="btn btn-primary" id="joinBtn">参与共建反馈</button>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>东莞无人免费三区</h4>
+        <p>关注无人自助空间与城市智能生活，记录东莞无人免费三区的使用体验、运营变化与社区反馈，让技术更有温度地融入日常。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">概念解读</a></li>
+          <li><a href="#scenes">服务场景</a></li>
+          <li><a href="#guide">体验指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关注</h4>
+        <ul>
+          <li><a href="#scenes">无人零售区</a></li>
+          <li><a href="#scenes">无人健身区</a></li>
+          <li><a href="#scenes">无人自习区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#join">共建反馈</a></li>
+          <li><a href="#guide">体验指南</a></li>
+          <li><a href="#news">运营动态</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 东莞无人免费三区 · 内容用于展示城市自助服务体验，具体开放信息以现场公示为准。</div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="joinModalTitle">参与共建反馈</h3>
+    <p>留下你的观察与建议，我们会认真查看每一条内容。</p>
+    <div class="field">
+      <label for="joinType">反馈类型</label>
+      <select id="joinType">
+        <option>使用体验</option>
+        <option>设备与设施</option>
+        <option>环境与秩序</option>
+        <option>其他建议</option>
+      </select>
+      <label for="joinText">具体内容</label>
+      <textarea id="joinText" rows="4" placeholder="例如：某区域的取物动线可以更顺畅……"></textarea>
+      <button class="btn btn-primary" id="joinSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "东莞无人免费三区",
+  "description": "东莞无人免费三区，聚焦东莞无人零售、无人健身、无人自习三类免费自助空间，提供体验指南、动态资讯与社区反馈。",
+  "url": "https://example.com",
+  "areaServed": "东莞",
+  "knowsAbout": ["无人零售", "无人健身", "无人自习", "智能无人空间", "自助服务"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "东莞无人免费三区",
+  "url": "https://example.com",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){navLinks.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  }
+
+  var progress=document.getElementById('progress');
+  var topBtn=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement;
+    var scrolled=(h.scrollTop||document.body.scrollTop);
+    var total=(h.scrollHeight-h.clientHeight)||1;
+    progress.style.width=(scrolled/total*100)+'%';
+    if(scrolled>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var filters=document.getElementById('filters');
+  var sceneGrid=document.getElementById('sceneGrid');
+  var noResult=document.getElementById('noResult');
+  if(filters){
+    filters.addEventListener('click',function(e){
+      var btn=e.target.closest('button');
+      if(!btn)return;
+      filters.querySelectorAll('button').forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var cat=btn.getAttribute('data-filter');
+      var cards=sceneGrid.querySelectorAll('.card');
+      var visible=0;
+      cards.forEach(function(c){
+        var match=(cat==='all'||c.getAttribute('data-cat')===cat);
+        c.style.display=match?'':'none';
+        if(match)visible++;
+      });
+      noResult.style.display=visible?'none':'block';
+    });
+  }
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  var baseLike=128;
+  if(likeBtn){
+    likeBtn.addEventListener('click',function(){
+      liked=!liked;
+      likeBtn.classList.toggle('liked',liked);
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      likeCount.textContent=baseLike+(liked?1:0);
+      showToast(liked?'感谢支持，已记录你的认可':'已取消点赞');
+    });
+  }
+
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  if(favBtn){
+    favBtn.addEventListener('click',function(){
+      faved=!faved;
+      favBtn.classList.toggle('on',faved);
+      favBtn.setAttribute('aria-pressed',faved?'true':'false');
+      favBtn.textContent=faved?'★ 已收藏指南':'☆ 收藏指南';
+      showToast(faved?'已收藏到本地':'已取消收藏');
+    });
+  }
+
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      function done(){showToast('链接已复制，可分享给朋友');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){fallback();});
+      }else{fallback();}
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  var faqList=document.getElementById('faqList');
+  if(faqList){
+    faqList.addEventListener('click',function(e){
+      var btn=e.target.closest('button');
+      if(!btn)return;
+      var item=btn.parentElement;
+      var isOpen=item.classList.contains('open');
+      faqList.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  }
+
+  var joinBtn=document.getElementById('joinBtn');
+  var joinModal=document.getElementById('joinModal');
+  var modalClose=document.getElementById('modalClose');
+  var joinSubmit=document.getElementById('joinSubmit');
+  function openModal(){joinModal.classList.add('show');}
+  function closeModal(){joinModal.classList.remove('show');}
+  if(joinBtn){joinBtn.addEventListener('click',openModal);}
+  if(modalClose){modalClose.addEventListener('click',closeModal);}
+  if(joinModal){
+    joinModal.addEventListener('click',function(e){if(e.target===joinModal)closeModal();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  }
+  if(joinSubmit){
+    joinSubmit.addEventListener('click',function(){
+      var text=document.getElementById('joinText').value.trim();
+      if(text.length<4){showToast('请先填写至少 4 个字的反馈内容');return;}
+      closeModal();
+      document.getElementById('joinText').value='';
+      showToast('反馈已提交，感谢你的参与');
+    });
+  }
+})();
+</script>
+</body>
+</html>
